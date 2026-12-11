@@ -63,4 +63,6 @@ Soy **Ema Enriquez**, Desarrollador de Software apasionado por crear productos w
   </a>
 </p>
 
-<!-- Espacio reservado para la imagen del final -->
+<p align="center">
+  <img src="./assets/banner_final.jpg" alt="Banner Final" width="100%" />
+</p>
