@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="445" viewBox="0 0 860 445" fill="none">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+
+  <!-- Outer Card -->
+  <rect x="0.5" y="0.5" width="859" height="444" rx="12" fill="#0d1117" stroke="#30363d"/>
+
+  <!-- Left Panel: Radar -->
+  <rect x="24" y="24" width="394" height="304" rx="10" fill="#0b0f14" stroke="#21262d"/>
+  <text x="44" y="54" fill="#2dd4bf" font-size="14" font-weight="600">Radar de lenguajes</text>
+  <polygon points="210.0,179.5 230.5,200.0 210.0,220.5 189.5,200.0" fill="none" stroke="#26303d" stroke-width="1"/><polygon points="210.0,159.0 251.0,200.0 210.0,241.0 169.0,200.0" fill="none" stroke="#26303d" stroke-width="1"/><polygon points="210.0,138.5 271.5,200.0 210.0,261.5 148.5,200.0" fill="none" stroke="#26303d" stroke-width="1"/><polygon points="210.0,118.0 292.0,200.0 210.0,282.0 128.0,200.0" fill="none" stroke="#26303d" stroke-width="1"/>
+  <line x1="210" y1="200" x2="210.0" y2="118.0" stroke="#26303d" stroke-width="1"/><line x1="210" y1="200" x2="292.0" y2="200.0" stroke="#26303d" stroke-width="1"/><line x1="210" y1="200" x2="210.0" y2="282.0" stroke="#26303d" stroke-width="1"/><line x1="210" y1="200" x2="128.0" y2="200.0" stroke="#26303d" stroke-width="1"/>
+  <polygon points="210.0,118.0 280.4,200.0 210.0,259.5 160.2,200.0" fill="#2dd4bf" fill-opacity="0.22" stroke="#2dd4bf" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="210.0" cy="118.0" r="3.5" fill="#2dd4bf" stroke="#0d1117" stroke-width="1.5"/>
+    <circle cx="280.4" cy="200.0" r="3.5" fill="#2dd4bf" stroke="#0d1117" stroke-width="1.5"/>
+    <circle cx="210.0" cy="259.5" r="3.5" fill="#2dd4bf" stroke="#0d1117" stroke-width="1.5"/>
+    <circle cx="160.2" cy="200.0" r="3.5" fill="#2dd4bf" stroke="#0d1117" stroke-width="1.5"/>
+  <text x="210.0" y="94.0" fill="#c9d1d9" font-size="12" font-weight="500" text-anchor="middle">TypeScript</text><text x="312.0" y="204.0" fill="#c9d1d9" font-size="12" font-weight="500" text-anchor="start">Python</text><text x="210.0" y="312.0" fill="#c9d1d9" font-size="12" font-weight="500" text-anchor="middle">JavaScript</text><text x="108.0" y="204.0" fill="#c9d1d9" font-size="12" font-weight="500" text-anchor="end">HTML</text>
+  <text x="44" y="312" fill="#8b949e" font-size="11">Proporción de código por lenguaje, escala raíz cuadrada</text>
+
+  <!-- Right Panel: Top Languages -->
+  <rect x="438" y="24" width="398" height="304" rx="10" fill="#0b0f14" stroke="#21262d"/>
+  <text x="458" y="54" fill="#2dd4bf" font-size="14" font-weight="600">Principales lenguajes</text>
+  <rect x="458" y="78" width="356" height="8" rx="4" fill="#1b222c"/>
+  <rect x="458.0" y="78" width="135.3" height="8" fill="#3178c6" rx="4"/><rect x="593.3" y="78" width="99.7" height="8" fill="#3572A5"/><rect x="693.0" y="78" width="71.2" height="8" fill="#f1e05a"/><rect x="764.2" y="78" width="49.8" height="8" fill="#e34c26" rx="4"/>
+  <circle cx="463" cy="118" r="4.5" fill="#3178c6"/>
+    <text x="476" y="122" fill="#e6edf3" font-size="13" font-weight="500">TypeScript</text>
+    <text x="814" y="122" fill="#2dd4bf" font-size="13" font-weight="600" text-anchor="end">38.0%</text>
+    <rect x="458" y="131" width="356" height="6" rx="3" fill="#1b222c"/>
+    <rect x="458" y="131" width="135.3" height="6" rx="3" fill="#3178c6"/><circle cx="463" cy="166" r="4.5" fill="#3572A5"/>
+    <text x="476" y="170" fill="#e6edf3" font-size="13" font-weight="500">Python</text>
+    <text x="814" y="170" fill="#2dd4bf" font-size="13" font-weight="600" text-anchor="end">28.0%</text>
+    <rect x="458" y="179" width="356" height="6" rx="3" fill="#1b222c"/>
+    <rect x="458" y="179" width="99.7" height="6" rx="3" fill="#3572A5"/><circle cx="463" cy="214" r="4.5" fill="#f1e05a"/>
+    <text x="476" y="218" fill="#e6edf3" font-size="13" font-weight="500">JavaScript</text>
+    <text x="814" y="218" fill="#2dd4bf" font-size="13" font-weight="600" text-anchor="end">20.0%</text>
+    <rect x="458" y="227" width="356" height="6" rx="3" fill="#1b222c"/>
+    <rect x="458" y="227" width="71.2" height="6" rx="3" fill="#f1e05a"/><circle cx="463" cy="262" r="4.5" fill="#e34c26"/>
+    <text x="476" y="266" fill="#e6edf3" font-size="13" font-weight="500">HTML</text>
+    <text x="814" y="266" fill="#2dd4bf" font-size="13" font-weight="600" text-anchor="end">14.0%</text>
+    <rect x="458" y="275" width="356" height="6" rx="3" fill="#1b222c"/>
+    <rect x="458" y="275" width="49.8" height="6" rx="3" fill="#e34c26"/>
+  <text x="458" y="312" fill="#8b949e" font-size="11">actualizado el 2026-12-11</text>
+
+  <!-- Bottom Panel: Activity Stats -->
+  <rect x="24" y="344" width="812" height="78" rx="10" fill="#0b0f14" stroke="#21262d"/>
+  <text x="44.0" y="372" fill="#8b949e" font-size="12">Repositorios</text><text x="44.0" y="402" fill="#2dd4bf" font-size="22" font-weight="700">12</text><line x1="227.0" y1="358" x2="227.0" y2="408" stroke="#21262d" stroke-width="1"/><text x="247.0" y="372" fill="#8b949e" font-size="12">Commits (último año)</text><text x="247.0" y="402" fill="#2dd4bf" font-size="22" font-weight="700">145</text><line x1="430.0" y1="358" x2="430.0" y2="408" stroke="#21262d" stroke-width="1"/><text x="450.0" y="372" fill="#8b949e" font-size="12">Pull requests</text><text x="450.0" y="402" fill="#2dd4bf" font-size="22" font-weight="700">18</text><line x1="633.0" y1="358" x2="633.0" y2="408" stroke="#21262d" stroke-width="1"/><text x="653.0" y="372" fill="#8b949e" font-size="12">Estrellas recibidas</text><text x="653.0" y="402" fill="#2dd4bf" font-size="22" font-weight="700">7</text>
+</svg>
