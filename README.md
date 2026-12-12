@@ -46,20 +46,17 @@ Soy **Ema Enriquez**, Desarrollador de Software apasionado por crear productos w
 <h3 align="center">Contacts</h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/tu-usuario" target="_blank">
+  <a href="https://linkedin.com/in/emaenriquez" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-1f7a7a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:tu-correo@gmail.com">
+  <a href="mailto:emaenriquez1985@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-1f7a7a?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <a href="https://instagram.com/tu-usuario" target="_blank">
+  <a href="https://instagram.com/emaenriquez.dev" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-1f7a7a?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://wa.me/tu-numero" target="_blank">
+  <a href="https://wa.me/+542634589953" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-1f7a7a?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
-  <a href="https://discord.com/users/tu-id" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-1f7a7a?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
 </p>
 
