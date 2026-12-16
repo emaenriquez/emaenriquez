@@ -41,7 +41,7 @@
     <text x="814" y="266" fill="#2dd4bf" font-size="13" font-weight="600" text-anchor="end">9.0%</text>
     <rect x="458" y="275" width="356" height="6" rx="3" fill="#1b222c"/>
     <rect x="458" y="275" width="32.0" height="6" rx="3" fill="#f1e05a"/>
-  <text x="458" y="312" fill="#8b949e" font-size="11">actualizado el 2026-12-15</text>
+  <text x="458" y="312" fill="#8b949e" font-size="11">actualizado el 2026-12-16</text>
 
   <!-- Bottom Panel: Activity Stats -->
   <rect x="24" y="344" width="812" height="78" rx="10" fill="#0b0f14" stroke="#21262d"/>
